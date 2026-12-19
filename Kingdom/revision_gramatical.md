@@ -167,3 +167,35 @@ Todo en singular: la misma mejilla besada y mojada.
 > me besaba en la mejilla, / y mi mejilla…
 
 Repetición a propósito: es el rito.
+
+## Straw ships
+
+### Erratas y puntuación (11 dic 2026)
+
+`--sometimes` → raya larga, a juego con el cierre del inciso; punto final tras *what it says*.
+
+### Decisiones aprobadas
+
+> since you fled her coasts → since you fled her shores
+
+Criterio: para una isla, y en registro de leyenda, *shores*.
+
+> could not give up all that → could not give all that up
+
+Criterio: con objeto corto, el phrasal verb se parte.
+
+> build a little ship from scraps → build a little ship from scraps and straw
+
+Criterio: la paja del título y de *a toy made of straw* tiene que estar en la construcción; *scraps and straw* alitera (elección del autor frente a *from straw*).
+
+> if one of them reached her / and she would understand what they say → … what it says
+
+Criterio: el sujeto es un solo barco.
+
+> ---those nightmares in which your spirit talked to the dead while your body sweated and twisted in her bed--- → partido en dos versos tras *the dead*
+
+### Conservado
+
+> if it was just revenge
+
+Doble lectura a propósito: «solo venganza» y «venganza justa».

@@ -67,3 +67,35 @@ Decisiones aprobadas:
 
 1. Se conserva el zeugma `Nos hicimos mil reverencias, / y risas, / y reverencias de nuevo`: buscado, lleva el terceto a una escena casi visual.
 2. Divergencias deliberadas: «La gracia llegó» frente a la repetición de *revelation*; «el metal y la piedra» frente a *the stone*; «tres mesas» frente a *room for three*; «estela de chispas relucientes» frente a *trail of light*; «corazón enorme»; «su camino a la salvación» sin *ultimate destiny in life*.
+
+## Mono no aware (Saudade) (19 dic 2026)
+
+Título y subtítulo iguales en las dos versiones. El subtítulo es un guiño para quien sabe: tan explícito como el título, no anuncia más que él.
+
+### Correcciones mecánicas
+
+Inglés: `in the beach` → `on the beach` (calco de «en la playa»); `Sixty five` → `sixty-five`; espacio doble; mayúscula a principio de verso solo tras punto; fuera las comas entre sujeto y verbo (`her feet, / almost`; `the sun itself, / seems`).
+
+Español: `de de perlas` → `de perlas`; `ha nadado esta tarde una cueva` → `en una cueva`; espacios dobles; mayúscula a principio de verso solo tras punto. Se respetan las comas de respiración (`sus pequeños pies,`; `mi hija,`; `su rostro,`; `que emanaba,`).
+
+### Conservado
+
+> almost a child … almost not touching the sand
+
+La repetición de *almost* es deliberada; no se cambia por *barely*.
+
+> seems to walk on her side
+
+No es calco de «a su lado» (*by her side*): dice que el sol está de su parte, que la favorece.
+
+`nenuphars`: raro en inglés, pero existe y suena a lo que debe.
+
+### Decisiones aprobadas
+
+1. El inglés adopta el final del español: `sixty-five years ago.` → `forty years before she was born.` La distancia se mide desde la hija, no desde el que mira: ha capturado una luz que emanaba cuando ella no existía. (La primera versión redondeaba a sesenta y cinco a propósito; la canción es de 1962.) El *she* se refiere a la hija, como los dos *she's* anteriores.
+2. El español adopta el *somehow* del inglés: `brilla como si, mágicamente,` → `brilla como si, de algún modo,`. No se nombra la explicación.
+3. El inglés toma las estalactitas del español y parte el verso: `she's been swimming in a cave, among nenuphars,` → `she's been swimming in a cave, / among stalactites and nenuphars,`. Las dos últimas estrofas quedan en siete versos.
+
+### Divergencias deliberadas
+
+`seems to walk on her side` frente a «Pasa de largo y el sol pasa con ella»: el inglés tiene el sol de su parte; en español el sol también pasa, que es el título dicho dentro del verso. `shining pearls` frente a «un rosario de perlas»; `running toward her navel` frente a «por su vientre»; `on the phone` solo en inglés; «sus pequeños pies» y «esta tarde» solo en español. Una estrofa en inglés para la muchacha, dos tercetos en español.

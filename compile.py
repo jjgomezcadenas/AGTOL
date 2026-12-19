@@ -43,6 +43,7 @@ AUXILIARY_SUFFIXES = (
 )
 
 POEM_TITLE_RE = re.compile(r"\\poemtitle\{([^{}]*)\}")
+POEM_SUBTITLE_RE = re.compile(r"\\poemsubtitle\{([^{}]*)\}")
 
 PANDOC_POEM_FILTER = r'''
 local function has_class(div, wanted)
@@ -135,7 +136,8 @@ def pandoc_source(source: Path) -> str:
             title = roman(automatic_title)
         return rf"\subsection*{{{title}}}"
 
-    return POEM_TITLE_RE.sub(replace_title, text)
+    text = POEM_TITLE_RE.sub(replace_title, text)
+    return POEM_SUBTITLE_RE.sub(lambda m: rf"\subsubsection*{{{m.group(1).strip()}}}", text)
 
 
 def clean_auxiliary_files(directory: Path, stem: str) -> None:
