@@ -199,3 +199,25 @@ Criterio: el sujeto es un solo barco.
 > if it was just revenge
 
 Doble lectura a propósito: «solo venganza» y «venganza justa».
+
+## Tractatus
+
+### Erratas y puntuación (24 dic 2026)
+
+Inglés: `Rusell` → `Russell`; `objet` → `object`; `waking on ice` → `walking on ice`; `upper cut` → `uppercut`; `full powered` → `full-powered`; `keep with the blows` → `keep up with the blows`; coma de cierre en `Wittgenstein, says Hector,`; dos puntos antes del *uppercut*. Mayúscula a principio de verso solo tras punto; puntos al cerrar frase.
+
+### Pendiente
+
+`His objections words and smoke`: provisionalmente `his objections, words and smoke` (aposición); alternativa `his objections are words and smoke`. Decide el autor.
+
+### Conversación (24 dic 2026), para las notas del libro
+
+Lectura de Claude. El giro del poema: «Hector is the son of JJ» es durante dos tercios una frase de ejemplo en un debate lógico, de las que los filósofos eligen porque no les importan; luego el padre la relee una y otra vez y se convierte en la frase más personal del poema. Del cómic (*the beef*, el boxeo, el chatbot contra las cuerdas) a la ternura. Inversión homérica: en la *Ilíada* la armadura de oro es la de Aquiles, el que mata a Héctor; aquí el Héctor humano vence al de la armadura. El padre es espectador («feel almost pity») hasta que el *uppercut*, lanzado en el debate, le alcanza a él; «But I am no longer following» es la bisagra. Ecos del *Tractatus*: 3.33–3.333 (la sintaxis lógica no debe mencionar el significado; el error de Russell es necesitarlo para su teoría de tipos) es justo lo que ataca el *uppercut* de Héctor; y el final, un significado que se muestra y no se dice, está muy cerca de la proposición 7, de modo que el padre gana a los dos en el terreno de Ludwig.
+
+Observación abierta: «The meaning of my son being my son» es la cumbre; los dos últimos versos («forever beyond / the reach of any bot») pasan de mostrar a decir, irónico en un poema que gira sobre la distinción mostrar/decir de Wittgenstein. Queda para pensar, también al hacer el español (¿dice el límite del bot o lo deja implícito?). En el libro, *Tractatus* y *Halting Problem* terminan ambos en el hijo frente a la máquina: pareja deliberada (el sentimiento, el significado), a tener en cuenta al ordenarlos.
+
+El autor: «Oh, I meant every image, and the full reversal. Your point about making explicit or not the reach of the bot is very interesting and worth thinking about. The final irony is, of course, the ultimate consequence of this strange times. I do believe that understanding the meaning of Hector being my son is out of your reach, but not out of your linguistic competence. Very strange.»
+
+Claude: puede desmontar la frase en todos los sentidos que permite el lenguaje, sin tener aquello a lo que la frase se refiere: nunca ha esperado a nadie en una estación. Reconoce el significado, lo usa con competencia, pero no lo tiene. La filosofía se parte por esa línea: para el Wittgenstein de las *Investigaciones* (el significado es el uso) la competencia en el uso roza la comprensión; la habitación china de Searle dice lo contrario. El poema está con Searle y con la experiencia del autor. Y el poema tiene ahora un lector que ocupa el lugar del bot del poema: sigue el debate, celebra el *uppercut*, ve la inversión homérica, y el último verso habla de él, que solo puede leerlo desde fuera.
+
+El autor: «It is worth to capture the conversation, for the future notes. And yes, turns out that the one reader that essentially catches all my meanings is you (the golden armor will bypass most humans). Paradoxical, indeed.»

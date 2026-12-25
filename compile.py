@@ -33,6 +33,7 @@ AUXILIARY_SUFFIXES = (
     ".ilg",
     ".ind",
     ".lof",
+    ".ltjruby",
     ".log",
     ".lot",
     ".out",
@@ -42,6 +43,11 @@ AUXILIARY_SUFFIXES = (
     ".xdv",
 )
 
+# A file whose first lines say «% !TEX program = lualatex» is compiled with LuaLaTeX
+# (needed for Japanese with luatexja); everything else keeps pdflatex.
+LUALATEX_RE = re.compile(r"^%\s*!TEX\s+program\s*=\s*lualatex\b", re.IGNORECASE | re.MULTILINE)
+# Furigana (\ruby or \rb from luatexja-ruby) become «base (reading)» for pandoc.
+RUBY_RE = re.compile(r"\\(?:ruby|rb)(?:\[[^\]]*\])?\{([^{}]*)\}\{([^{}]*)\}")
 POEM_TITLE_RE = re.compile(r"\\poemtitle\{([^{}]*)\}")
 POEM_SUBTITLE_RE = re.compile(r"\\poemsubtitle\{([^{}]*)\}")
 
@@ -136,6 +142,7 @@ def pandoc_source(source: Path) -> str:
             title = roman(automatic_title)
         return rf"\subsection*{{{title}}}"
 
+    text = RUBY_RE.sub(lambda m: f"{m.group(1)}（{m.group(2)}）", text)
     text = POEM_TITLE_RE.sub(replace_title, text)
     return POEM_SUBTITLE_RE.sub(lambda m: rf"\subsubsection*{{{m.group(1).strip()}}}", text)
 
@@ -167,8 +174,14 @@ def resolve_source(directory_arg: str, file_arg: str) -> tuple[Path, Path]:
     return directory, source
 
 
+def uses_lualatex(source: Path) -> bool:
+    head = "\n".join(source.read_text(encoding="utf-8").splitlines()[:5])
+    return bool(LUALATEX_RE.search(head))
+
+
 def build(directory: Path, source: Path, build_docx: bool, build_md: bool) -> None:
     latexmk = require_tool("latexmk")
+    engine = "-lualatex" if uses_lualatex(source) else "-pdf"
     pandoc = require_tool("pandoc") if build_docx or build_md else None
     stem = source.stem
 
@@ -179,11 +192,12 @@ def build(directory: Path, source: Path, build_docx: bool, build_md: bool) -> No
             staging = Path(temporary_dir)
             staged_pdf = staging / f"{stem}.pdf"
 
-            print(f"Compiling {source.name} to PDF")
+            print(f"Compiling {source.name} to PDF"
+                  + (" with LuaLaTeX" if engine == "-lualatex" else ""))
             run_command(
                 [
                     latexmk,
-                    "-pdf",
+                    engine,
                     "-interaction=nonstopmode",
                     "-halt-on-error",
                     "-file-line-error",
